@@ -1,6 +1,8 @@
 # uptime-monitor
 # Azure Website Uptime Monitor
 
+Watch Here: https://www.loom.com/share/fe15a6abf0f84d5ca43aa6a63cd505de
+
 A serverless monitor that checks a website every 5 minutes, records every result, and sends an email and SMS when a check does not pass. Infrastructure is deployed with Terraform and the monitoring logic is written in Python.
 
 **Walkthrough video:** `<add Loom link>`
